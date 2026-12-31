@@ -1,6 +1,6 @@
 # DevOps Portfolio
 
-**AWS | Terraform | CI/CD | Infrastructure as Code**
+**AWS | Terraform | Kubernetes | CI/CD | Infrastructure as Code**
 
 ---
 
@@ -38,6 +38,19 @@
 **🔗 [View Project →](https://github.com/YahorDubrouski/AWS/tree/main/serverless-application)**
 
 **📁 [View AWS Projects Repository →](https://github.com/YahorDubrouski/AWS)**
+
+---
+
+## Kubernetes
+
+### Backend application on Minikube
+![Kubernetes architecture](kubernetes-cluster-showcase/diagram.png)
+
+Kubernetes setup for a Laravel API: Helm API and worker, Gateway HTTPS, CPU HPA, MySQL and Redis StatefulSets, NetworkPolicy, Grafana, and Headlamp.
+
+**Stack:** Kubernetes, Helm, Docker, Grafana, Prometheus, Loki, MySQL, Redis
+
+**🔗 [View Project →](https://github.com/YahorDubrouski/kubernetes-cluster-showcase)**
 
 ---
 
@@ -123,6 +136,7 @@ CPU on this host moved between 25% and 74% in seven minutes. Disk and the kernel
 
 ![AWS Solutions Architect Associate](certificates/png/AWS%20Certified%20Solutions%20Architect%20-%20Associate%20certificate.png)
 ![Terraform Associate](certificates/png/Terraform_Associate.png)
+![Certified Kubernetes Administrator (CKA)](certificates/png/Udemy_Certified_Kubernetes_Administrator_CKA.png)
 
 **📁 [View All Certificates →](https://github.com/YahorDubrouski/Certificates)**
 
@@ -133,7 +147,7 @@ CPU on this host moved between 25% and 74% in seven minutes. Disk and the kernel
 **Cloud:** AWS, DigitalOcean
 **IaC:** Terraform  
 **CI/CD:** GitHub Actions, GitLab CI, Jenkins, BitBucket Pipelines
-**Containers:** Docker  
+**Containers:** Docker, Kubernetes
 **Languages:** Python, PHP, JavaScript, Bash, HCL
 
 ---
@@ -141,6 +155,7 @@ CPU on this host moved between 25% and 74% in seven minutes. Disk and the kernel
 ## 🔗 Projects
 
 - **AWS Projects:** [GitHub](https://github.com/YahorDubrouski/AWS)
+- **Kubernetes Cluster Showcase:** [GitHub](https://github.com/YahorDubrouski/kubernetes-cluster-showcase)
 - **Terraform Infrastructure:** [GitHub](https://github.com/YahorDubrouski/terraform-aws-infrastructure)
 - **Terraform CI/CD:** [GitHub](https://github.com/YahorDubrouski/terraform-ci-cd)
 - **CI/CD Showcase:** [GitHub](https://github.com/YahorDubrouski/ci-showcase)
